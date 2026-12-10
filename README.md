@@ -22,7 +22,7 @@ Completed in December 2025 at Sorbonne Université (Paris), within two [IPSL](ht
 
 ## Journal articles
 ### Published
-* É. Vignon, K. Arjdal, F. Cheruy, et al., "Designing a fully-tunable and versatile TKE-l turbulence parameterization for atmospheric models", _Journal of Advances in Modeling Earth Systems_, doi:https://doi.org/10.1029/2024MS004400.
+* Vignon, É., Arjdal, K., Cheruy, F., Coulon-Decorzens, M., Dehondt, C., Dubos, T., Fromang, S., Hourdin, F., Lange, L., Raillard, L., Rivière, G., Roehrig, R., Sima, A., Spiga, A., and **Tiengou, P.**: Designing a fully-tunable and versatile TKE-l turbulence parameterization for the simulation of stable boundary layers, _Journal of Advances in Modeling Earth Systems_, 16, e2024MS004400, https://doi.org/10.1029/2024MS004400, 2024.
 * **Tiengou, P.**, Ducharne, A., and Cheruy, F.: Regional impacts of irrigation on the atmospheric and terrestrial water cycle of the Iberian Peninsula in a climate model, _Earth System Dynamics_, 17, 843–876, https://doi.org/10.5194/esd-17-843-2026, 2026.
 
 ### In review
